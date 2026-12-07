@@ -94,7 +94,7 @@ flowchart TD
 1. Install Python 3.10 or newer.
 2. Clone the repository and open the folder:
    ```bash
-   git clone <YOUR-GITHUB-REPO-URL>
+   git clone <https://github.com/Emily440198/ta-grading-queue>
    cd ta-grading-queue
    ```
 3. Install the requirements (`requirements.txt` contains `gradio`):
